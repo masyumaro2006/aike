@@ -11,6 +11,7 @@ display: inline-block;
   box-shadow: 3px 3px 0px #ff9ec7;
 }
 
+
 .images {
 	display: flex;
 	flex-wrap: nowrap;
@@ -75,6 +76,39 @@ button {
   cursor: pointer;
 }
 
+.card-box {
+  background: #ffffff;
+  border: 2px solid #ff9ec7;
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+dialog#lightbox {
+  border: 3px solid #ff9ec7;
+  border-radius: 16px;
+  padding: 14px;
+  background: #fff0f6;
+  max-width: 90vw;
+  text-align: center;
+}
+
+dialog#lightbox::backdrop {
+  background: rgba(58, 28, 38, 0.6);
+}
+
+dialog#lightbox img {
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 10px;
+}
+
 footer {
   margin-top: 24px;
   padding: 10px 14px;
@@ -87,4 +121,9 @@ footer {
   border-radius: 12px;
   box-shadow: 0 3px 8px rgba(255, 105, 180, 0.15);
 }
+
+[hidden] {
+  display: none !important;
+}
+
 
