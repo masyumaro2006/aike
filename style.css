@@ -1,3 +1,16 @@
+h1 {
+display: inline-block;
+  white-space: nowrap;
+  padding: 6px 14px;
+  font-size: 22px;
+  font-weight: 900;
+  color: #ff4da6;
+  background-color: #ffffff;
+  border: 2px solid #ff9ec7;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0px #ff9ec7;
+}
+
 .images {
 	display: flex;
 	flex-wrap: nowrap;
