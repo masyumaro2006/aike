@@ -2,7 +2,7 @@
 
 A lightweight, zero-dependency Single Page Application (SPA) image gallery inspired by Y2K and cutecore aesthetics. Built with semantic HTML5, CSS3 Flexbox, and modular Vanilla JavaScript (`script.js`)—zero frameworks, zero external libraries.
 
-🔗 **Live Demo:** https://github.io
+🔗 **Live Demo:** https://masyumaro2006.github.io/aike/
 
 ## Features
 - **REST API Random Photo (`fetch` + `async/await`):** Fetches aesthetic artwork on demand from a public API with loading state handling and `try/catch` error fallback.
